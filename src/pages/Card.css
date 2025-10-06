@@ -1,0 +1,72 @@
+.card-container {
+  width: 400px;
+  height: 250px;
+  background-color: #eee;
+  border-radius: 10px;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background-color: #8B0000; /* Dark red color */
+  color: white;
+  padding: 15px 20px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.card-number {
+  font-size: 14px;
+}
+
+.body {
+  background-color: #f7f7f7;
+  padding: 20px;
+  display: flex;
+  flex-grow: 1;
+  align-items: center;
+}
+
+.photo-placeholder {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #ccc;
+  background-color: #fff;
+  margin-right: 20px;
+}
+
+.details {
+  flex-grow: 1;
+  font-size: 14px;
+}
+
+.details p {
+  margin: 5px 0;
+}
+
+.data {
+  font-weight: bold;
+  color: #333;
+}
+
+.data.active {
+  color: #008000; /* Green for active status */
+}
+
+.barcode {
+  width: 80px;
+  height: 50px;
+  background-image: linear-gradient(to right, #000 10%, transparent 10%, transparent 20%, #000 20%, #000 30%, transparent 30%, transparent 40%, #000 40%, #000 50%, transparent 50%, transparent 60%, #000 60%, #000 70%, transparent 70%, transparent 80%, #000 80%, #000 90%, transparent 90%);
+  background-size: 100% 100%;
+}
